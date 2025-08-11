@@ -22,7 +22,7 @@ Somos um coletivo universitário focado em desenvolver soluções digitais, auto
 
 | Projeto       | Descrição                                                                 |
 |--------------|---------------------------------------------------------------------------|
-| 🧙 Plataforma de RPG | Sistema online com ficha interativa, salas de jogo e integração em tempo real |
+| Plataforma de Denúncia | Plataforma de denuncia anônima com backend seguro, criptografia ponta-a-ponta e verificação de integridade. |
 
 ---
 
